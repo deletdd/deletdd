@@ -1,1 +1,2 @@
-# hey im Felix, [click for more](https://bio.deletd.cc)
+hey im Felix, im **NOT** a chill dude
+[socials](https://bio.deletd.cc)
