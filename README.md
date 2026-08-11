@@ -1,3 +1,3 @@
-hey im Felix, im **NOT** a chill dude
+hey im Felix, im an average dude from quebec
 
-[socials](https://bio.deletd.cc)
+[home {W.I.P.}](https://deletd.cc)
